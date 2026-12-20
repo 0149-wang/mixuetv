@@ -1,11 +1,86 @@
-<h1>地址发布页</h1>
-<h2>😎😎蜜穴TV (mixue.tv) 地址发布😎😎 </h2>
-<h2>❤️ 👉 【地址1】 ： <a href="https://mx0001.xyz">https://mx0001.xyz</a> </h2>
-<h2>❤️ 👉 【地址2】 ： <a href="https://mx0002.xyz">https://mx0002.xyz</a> </h2>
-<h2>❤️ 👉 【地址3】 ： <a href="https://mx0003.xyz">https://mx0003.xyz</a> </h2>
-<h2>❤️ 👉 【地址4】 ： <a href="https://mx0004.xyz">https://mx0004.xyz</a> </h2>
-<h2>❤️ 👉 【地址5】 ： <a href="https://mx0005.xyz">https://mx0005.xyz</a> </h2>
-<h2>❤️ 👉 【Telegram】 ：<a href="https://t.me/mahuayun1">https://t.me/mahuayun1</a> </h2>
-<h2>❤️ 👉 【邮箱联系方式】 ：mixuetv@gmail.com </h2>
-<h2>❤️ 👉 【重要提醒】收藏 蜜穴TV mixue.tv ，避免迷路！</h2>
-<h2>📧 邮箱联系方式: mixuetv@gmail.com （以上地址无法访问请发送任意内容获取最新地址）</h2>
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+    <title>大流量卡永久地址-全国靓号精选|物联网服务|无忧号卡一站式办理</title>
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+    <meta name="keywords" content="大流量卡,全国靓号,物联网设备,宽带办理,通信省钱,无忧号卡">
+    <meta name="description" content="告别流量焦虑，告别选号烦恼！无忧号卡提供大流量卡/全国靓号/物联网设备/宽带办理服务，高性价比+费用透明，帮您省下每一分通信成本">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="page-wrapper">
+        <h1 class="site-title">无忧号卡地址发布页</h1>
+        
+        <div class="main-container">
+            <div class="bookmark-tip">
+                <p>请 Ctrl+D 收藏本页到浏览器收藏夹</p>
+            </div>
+            <div class="address-section">
+                <div class="address-card">
+                    <div class="card-info">
+                        <h2>大流量卡平台1</h2>
+                        <p class="url">vip.777haoka.cn/index?k=a0N6czF2M3B6SUk9</p>
+                    </div>
+                    <a href="https://vip.777haoka.cn/index?k=a0N6czF2M3B6SUk9" target="_blank" class="access-btn">点击进入</a>
+                </div>
+                <div class="address-card">
+                    <div class="card-info">
+                        <h2>大流量卡平台2</h2>
+                        <p class="url">h5.gantanhao.com/url?value=ALvdj1746590495036</p>
+                    </div>
+                    <a href="https://h5.gantanhao.com/url?value=ALvdj1746590495036" target="_blank" class="access-btn">点击进入</a>
+                </div>
+                <div class="address-card">
+                    <div class="card-info">
+                        <h2>大流量卡平台2</h2>
+                        <p class="url">haokawx.lot-ml.com/Product/Index/589040</p>
+                    </div>
+                    <a href="https://haokawx.lot-ml.com/Product/Index/589040" target="_blank" class="access-btn">点击进入</a>
+                </div>
+                <div class="address-card">
+                    <div class="card-info">
+                        <h2>大流量卡平台4</h2>
+                        <p class="url">katuitui.landoucloud.com/s/R4vkcfbQ</p>
+                    </div>
+                    <a href="https://katuitui.landoucloud.com/s/R4vkcfbQ" target="_blank" class="access-btn">点击进入</a>
+                </div>
+            </div>
+            <div class="qrcode-section">
+                <h2>扫描二维码访问本站</h2>
+                <div class="qrcode-container">
+                    <img src="images/qrcode.png" alt="二维码" class="qrcode">
+                </div>
+            </div>
+            <div class="address-section">
+                <a href="https://vip.777haoka.cn/order/index?uid=a0N6czF2M3B6SUk9&pid=2027" target="_blank">
+                    <img src="https://vip.777haoka.cn/upload/sp_1748051414050.jpg" alt="">
+                </a>
+                <a href="https://vip.777haoka.cn/order/index?uid=a0N6czF2M3B6SUk9&pid=1861" target="_blank">
+                    <img src="https://vip.777haoka.cn/upload/sp_1744689086541.jpg" alt="">
+                </a>
+                <a href="https://vip.777haoka.cn/order/index?uid=a0N6czF2M3B6SUk9&pid=2042" target="_blank">
+                    <img src="https://vip.777haoka.cn/upload/sp_1748272618045.png" alt="">
+                </a>
+                <a href="https://katuitui.landoucloud.com/h5#/pages/goods/index?goodsId=5334&bd_vid=&promoCode=R4vkcfbQ" target="_blank">
+                    <img src="https://apiksjhao.ksjhaoka.com/images/product/202503/06/QpD3oMM0DVpyo30IOfirnXeRXoe3VBahkbqRcXCs.jpg" alt="">
+                </a>
+                <a href="https://haokawx.lot-ml.com/h5order/index?pudiD=1228&userid=589040" target="_blank">
+                    <img src="https://haokaapi.lot-ml.com/upload/ProductUpDateImage/20250324/cfd4af9a52e64a9fa4b1a5a754d75d80.jpg" alt="">
+                </a>
+                <a href="https://haokawx.lot-ml.com/h5order/index?pudiD=1359&userid=589040" target="_blank">
+                    <img src="https://haokaapi.lot-ml.com/upload/ProductUpDateImage/20250511/a227ee9bbb1b46839bbd908e7a127577.jpg" alt="">
+                </a>
+            </div>
+        </div>
+        
+        <footer>
+            <p id="copyright">&copy; <script>document.write(new Date().getFullYear())</script> 无忧号卡. All Rights Reserved</p>
+        </footer>
+    </div>
+
+    <script src="js/particles.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
